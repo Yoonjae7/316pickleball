@@ -273,6 +273,23 @@
   }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
   $$('.reveal, .cross-fig, .gallery .shot').forEach(n => io.observe(n));
 
+  /* ── the health figures run up as they come into view ─────────── */
+  if (!reduce) {
+    const run = n => {
+      const to = +n.dataset.count, t0 = performance.now();
+      const step = t => {
+        const u = clamp((t - t0) / 1100);
+        n.textContent = Math.round(to * (1 - Math.pow(1 - u, 3)));
+        if (u < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    const seen = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { seen.unobserve(e.target); run(e.target); }
+    }), { threshold: .6 });
+    $$('[data-count]').forEach(n => { n.textContent = '0'; seen.observe(n); });
+  }
+
   /* ── gallery progress on phones ────────────────────────────────── */
   const gallery = $('#gallery'), rail = $('#rail');
   const onSwipe = () => {

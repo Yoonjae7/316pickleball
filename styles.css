@@ -144,6 +144,26 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;letter
   .js .gallery .shot.in img{clip-path:inset(0)}
 }
 
+/* ── why pickleball: three findings, set out on a court seen from above ── */
+.why{padding-bottom:0;max-width:1180px}
+.apron{background:var(--olive);padding:clamp(12px,2vw,28px)}
+.proof{display:grid;background:var(--court);border:3px solid var(--line);color:var(--line);text-align:center}
+.proof li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:34px 16px 22px}
+.proof li+li{border-top:3px solid var(--line)}
+.proof>li>.ico{width:44px;height:44px;stroke-width:1.5;color:var(--ball)}
+.proof strong{font:italic 800 clamp(72px,22vw,112px)/1 var(--num);letter-spacing:-.02em;color:var(--ball);white-space:nowrap;padding-right:.06em}
+.proof strong small{font-size:.32em;letter-spacing:0;color:var(--line);margin-inline:.14em}
+.proof p{font-weight:900;font-size:19px;line-height:1.45}
+.proof em{font-style:normal;color:var(--ball)}
+.cite{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;margin-top:2px;font-size:11.5px;font-weight:500;line-height:1.4;opacity:.8;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(248,246,240,.45)}
+.cite .ico{width:12px;height:12px}
+.proof-note{font-size:11.5px;color:#5B6670;margin-top:10px;text-align:right}
+@media (min-width:900px){
+  .proof{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .proof li+li{border-top:0;border-left:3px solid var(--line)}
+  .proof strong{font-size:clamp(72px,7vw,104px)}
+}
+
 /* ── prices ── */
 .price{max-width:980px}
 .tabs{position:sticky;top:calc(var(--head) + env(safe-area-inset-top));z-index:20;display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);border:2px solid var(--ink);margin-bottom:20px}
@@ -232,13 +252,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;letter
 .js .cross-fig.in .draw{stroke-dashoffset:0}
 .js .cross-fig.in .net{opacity:.42}
 @media (min-width:900px){.com-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
-.sunday{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;margin-top:44px;background:var(--paper);color:var(--ink);padding:26px 22px 22px}
-.sunday .grace{width:54px;height:54px;stroke-width:1.1;color:var(--forest)}
-.sunday h3{font-weight:900;font-size:19px;line-height:1.35}
-.sunday h3 span{display:block;font:italic 800 12px var(--num);letter-spacing:.18em;color:var(--coral-deep);margin-bottom:4px}
-.sunday p{font-size:14.5px;margin-top:8px}
-.sunday .num{grid-column:2;justify-self:end;font:400 17px var(--serif);letter-spacing:.14em;color:#5B6670}
-@media (min-width:760px){.sunday{grid-template-columns:auto 1fr auto;align-items:center;padding:34px 40px;gap:28px}.sunday .num{grid-column:3;align-self:end}}
 
 /* ── manners ── */
 .rule-list{display:grid;border-top:3px solid var(--ink)}
