@@ -50,6 +50,14 @@
       </div>
     </div>
     <p class="hint" id="hint" aria-hidden="true">아래로 밀면 서브<i></i></p>
+    <svg class="front" id="front" aria-hidden="true" preserveAspectRatio="none"></svg>
+    <div class="finale" id="finale">
+      <p aria-hidden="true"><b>비 오는 날?</b><span lang="en">No Problem</span></p>
+      <div class="cta">
+        <button class="btn btn-ink" type="button" data-open-sheet>예약·문의하기</button>
+        <a class="btn btn-line" data-naver href="https://map.naver.com/p/search/316%ED%94%BC%ED%81%B4%EB%B3%BC" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>네이버 지도</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -63,19 +71,17 @@
 
 <!-- ───────── SPACE ───────── -->
 <section class="space sec" id="space" aria-labelledby="space-h">
-  <header class="sec-head reveal">
-    <p class="tag-en">THE SPACE</p>
-    <h2 id="space-h">주황 벽, 초록 코트.<br>날씨는 상관없어요.</h2>
-    <p>실내 코트 바로 앞에는 경기를 보며 쉬어 가는 라운지가 있어요.</p>
+  <header class="sec-head sr">
+    <h2 id="space-h">비 오는 날?<br><span class="np" lang="en">No Problem</span></h2>
   </header>
 
   <ul class="gallery" id="gallery">
-    <li class="shot g-a"><figure><img src="img/court-wide.webp" srcset="img/court-wide.webp 900w, img/court-wide@2x.webp 2000w" sizes="(min-width: 900px) 96vw, 130vw" width="900" height="397" alt="네트 너머로 316 로고가 걸린 주황색 벽이 보이는 실내 코트"><figcaption><b>코트</b><span>네트 너머의 316</span></figcaption></figure></li>
-    <li class="shot g-b"><figure><img src="img/lounge.webp" srcset="img/lounge.webp 720w, img/lounge@2x.webp 1206w" sizes="(min-width: 900px) 46vw, 82vw" width="720" height="712" loading="lazy" alt="코트 앞에 놓인 올리브색 테이블과 의자"><figcaption><b>라운지</b><span>코트 바로 앞 쉬는 자리</span></figcaption></figure></li>
-    <li class="shot g-c"><figure><img src="img/floor-logo.webp" srcset="img/floor-logo.webp 720w, img/floor-logo@2x.webp 1400w" sizes="(min-width: 900px) 46vw, 82vw" width="720" height="730" loading="lazy" alt="올리브색 바닥에 흰색으로 그려진 316 PICKLEBALL 로고"><figcaption><b>바닥</b><span>코트 곁의 흰 선과 로고</span></figcaption></figure></li>
-    <li class="shot g-d"><figure><img src="img/court-logo.webp" srcset="img/court-logo.webp 720w, img/court-logo@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="667" loading="lazy" alt="패들 거치대 너머로 네트와 벽면 로고가 보이는 모습"><figcaption><b>패들</b><span>거치대에 나란히</span></figcaption></figure></li>
-    <li class="shot g-e"><figure><img src="img/reception.webp" srcset="img/reception.webp 720w, img/reception@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="554" loading="lazy" alt="짙은 초록 벽에 흰색 316 PICKLEBALL 간판이 걸린 리셉션"><figcaption><b>리셉션</b><span>짙은 초록 벽</span></figcaption></figure></li>
-    <li class="shot g-f"><figure><img src="img/entrance.webp" srcset="img/entrance.webp 720w, img/entrance@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="625" loading="lazy" alt="316 PICKLEBALL 로고가 붙은 유리 출입문"><figcaption><b>입구</b><span>이 문을 찾으세요</span></figcaption></figure></li>
+    <li class="shot g-a"><figure><img src="img/court-wide.webp" srcset="img/court-wide.webp 900w, img/court-wide@2x.webp 2000w" sizes="(min-width: 900px) 96vw, 130vw" width="900" height="397" alt="네트 너머로 316 로고가 걸린 주황색 벽이 보이는 실내 코트"></figure></li>
+    <li class="shot g-b"><figure><img src="img/lounge.webp" srcset="img/lounge.webp 720w, img/lounge@2x.webp 1206w" sizes="(min-width: 900px) 46vw, 82vw" width="720" height="712" loading="lazy" alt="코트 앞에 놓인 올리브색 테이블과 의자"></figure></li>
+    <li class="shot g-c"><figure><img src="img/floor-logo.webp" srcset="img/floor-logo.webp 720w, img/floor-logo@2x.webp 1400w" sizes="(min-width: 900px) 46vw, 82vw" width="720" height="730" loading="lazy" alt="올리브색 바닥에 흰색으로 그려진 316 PICKLEBALL 로고"></figure></li>
+    <li class="shot g-d"><figure><img src="img/court-logo.webp" srcset="img/court-logo.webp 720w, img/court-logo@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="667" loading="lazy" alt="패들 거치대 너머로 네트와 벽면 로고가 보이는 모습"></figure></li>
+    <li class="shot g-e"><figure><img src="img/reception.webp" srcset="img/reception.webp 720w, img/reception@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="554" loading="lazy" alt="짙은 초록 벽에 흰색 316 PICKLEBALL 간판이 걸린 리셉션"></figure></li>
+    <li class="shot g-f"><figure><img src="img/entrance.webp" srcset="img/entrance.webp 720w, img/entrance@2x.webp 1400w" sizes="(min-width: 900px) 31vw, 82vw" width="720" height="625" loading="lazy" alt="316 PICKLEBALL 로고가 붙은 유리 출입문"></figure></li>
   </ul>
   <div class="rail" aria-hidden="true"><i id="rail"></i></div>
 </section>
@@ -83,8 +89,7 @@
 <!-- ───────── PRICES ───────── -->
 <section class="price sec" id="price" aria-labelledby="price-h">
   <header class="sec-head reveal">
-    <p class="tag-en">PLAY · RENT · LEARN</p>
-    <h2 id="price-h">치고, 빌리고, 배우고</h2>
+    <h2 id="price-h">이용 요금</h2>
   </header>
 
   <div class="tabs" role="tablist" aria-label="이용 방식">
@@ -97,7 +102,7 @@
   <!-- open play -->
   <div class="panel" role="tabpanel" id="p-open" aria-labelledby="t-open">
     <div class="board reveal">
-      <div class="board-head"><p>다양한 분들과 함께, 실력에 맞는 매너 있는 게임.</p><span>1인 · 2시간</span></div>
+      <div class="board-head"><span>1인 · 2시간</span></div>
       <ul class="rows">
         <li><svg class="ico"><use href="#i-dawn"/></svg><div><b>평일 오전</b></div><strong>16,000<small>원</small></strong></li>
         <li><svg class="ico"><use href="#i-noon"/></svg><div><b>평일 오후</b></div><strong>18,000<small>원</small></strong></li>
@@ -106,17 +111,17 @@
       </ul>
     </div>
     <ul class="facts reveal">
-      <li><svg class="ico"><use href="#i-team"/></svg><b>정원 7명</b><span>쾌적한 게임을 위한 정원제</span></li>
-      <li><svg class="ico"><use href="#i-clock"/></svg><b>2시간 단위</b><span>원하는 시간만 선택</span></li>
-      <li><svg class="ico"><use href="#i-ball"/></svg><b>새 공 제공</b><span>새 공으로 진행해요</span></li>
-      <li><svg class="ico"><use href="#i-water"/></svg><b>웰컴 드링크</b><span>생수를 드려요</span></li>
+      <li><svg class="ico"><use href="#i-team"/></svg><b>정원 7명</b></li>
+      <li><svg class="ico"><use href="#i-clock"/></svg><b>2시간 단위</b></li>
+      <li><svg class="ico"><use href="#i-ball"/></svg><b>새 공 제공</b></li>
+      <li><svg class="ico"><use href="#i-water"/></svg><b>생수 제공</b></li>
     </ul>
   </div>
 
   <!-- rental -->
   <div class="panel" role="tabpanel" id="p-rent" aria-labelledby="t-rent" hidden>
     <div class="board">
-      <div class="board-head"><p>원하는 시간대에 우리 팀끼리. 기본 2시간부터.</p><span>코트 · 1시간</span></div>
+      <div class="board-head"><span>코트 · 1시간</span></div>
       <ul class="rows">
         <li><svg class="ico"><use href="#i-dawn"/></svg><div><b>오전</b><span>06:00–12:00</span></div><strong>32,000<small>원</small></strong></li>
         <li><svg class="ico"><use href="#i-noon"/></svg><div><b>오후</b><span>12:00–17:00</span></div><strong>36,000<small>원</small></strong></li>
@@ -125,10 +130,10 @@
       </ul>
     </div>
     <ul class="facts">
-      <li><svg class="ico"><use href="#i-team"/></svg><b>최대 8명</b><span>팀 단위 이용</span></li>
-      <li><svg class="ico"><use href="#i-clock"/></svg><b>기본 2시간</b><span>표시 요금은 1시간 기준</span></li>
-      <li><svg class="ico"><use href="#i-ball"/></svg><b>개인 공 지참</b><span>대관 시에는 공을 챙겨 주세요</span></li>
-      <li><svg class="ico"><use href="#i-water"/></svg><b>웰컴 드링크</b><span>생수를 드려요</span></li>
+      <li><svg class="ico"><use href="#i-team"/></svg><b>최대 8명</b></li>
+      <li><svg class="ico"><use href="#i-clock"/></svg><b>기본 2시간</b></li>
+      <li><svg class="ico"><use href="#i-ball"/></svg><b>개인 공 지참</b></li>
+      <li><svg class="ico"><use href="#i-water"/></svg><b>생수 제공</b></li>
     </ul>
   </div>
 
@@ -155,13 +160,13 @@
     </ul>
     <div class="perk">
       <svg class="ico"><use href="#i-paddle"/></svg>
-      <p><b>레슨 회원은 오픈플레이 5,000원 할인</b><span>등록한 횟수만큼 적용돼요. 4회 등록하면 오픈플레이 4회, 매번 5,000원.</span></p>
+      <p><b>레슨 회원은 오픈플레이 5,000원 할인</b><span>등록한 횟수만큼 적용</span></p>
     </div>
-    <p class="fine">모든 레슨에 코트 이용료가 포함되어 있어요. 2:1 레슨은 1인 기준 금액입니다.</p>
+    <p class="fine">모든 레슨은 코트 이용료 포함</p>
   </div>
 
   <div class="price-cta reveal">
-    <button class="btn btn-ink" type="button" data-open-sheet>이 시간에 예약 문의<svg class="ico"><use href="#i-go"/></svg></button>
+    <button class="btn btn-ink" type="button" data-open-sheet>예약 문의<svg class="ico"><use href="#i-go"/></svg></button>
   </div>
 </section>
 
@@ -182,12 +187,6 @@
     <div class="cross-fig" id="crossfig" aria-hidden="true"><svg viewBox="0 0 330 690" width="330" height="690"><path class="cr draw" pathLength="1" d="M165.0 105.0V450.0"/><path class="cr draw" pathLength="1" d="M67.5 240.0H262.5"/><path class="ct draw" pathLength="1" d="M15.0 15.0H315.0V675.0H15.0ZM15.0 450.0H315.0M15.0 240.0H67.5M262.5 240.0H315.0M165.0 15.0V105.0M165.0 450.0V675.0"/><path class="net" d="M0.0 345.0H330.0"/></svg></div>
   </div>
 
-  <ul class="three reveal">
-    <li><b lang="en">PLAY</b><span>처음이어도 괜찮아요. 함께 치며 금방 랠리가 됩니다.</span></li>
-    <li><b lang="en">LOVE</b><span>낯선 얼굴도 반갑게. 코트에서는 모두가 파트너예요.</span></li>
-    <li><b lang="en">GIVE</b><span>한 번 더 받아 주는 마음을 나눕니다.</span></li>
-  </ul>
-
   <div class="sunday reveal">
     <svg class="ico grace"><use href="#i-grace"/></svg>
     <div>
@@ -197,30 +196,25 @@
     <span class="num" aria-hidden="true">3:16</span>
   </div>
 
-  <figure class="banners reveal">
-    <img src="img/banners.webp" srcset="img/banners.webp 720w, img/banners@2x.webp 1200w" sizes="(min-width: 900px) 34vw, 90vw" width="720" height="1242" loading="lazy" alt="벽에 걸린 PLAY LOVE GIVE 배너와 함께 운동하고 사랑으로 연결되는 316 커뮤니티 배너">
-  </figure>
 </section>
 
 <!-- ───────── HOUSE RULES ───────── -->
 <section class="rules sec" id="rules" aria-labelledby="rules-h">
   <header class="sec-head reveal">
-    <p class="tag-en">COURT MANNERS</p>
     <h2 id="rules-h">함께 만드는<br>쾌적한 316</h2>
   </header>
   <ol class="rule-list">
-    <li class="reveal"><svg class="ico"><use href="#i-shoe"/></svg><div><b>실내 운동화는 꼭 착용</b><span>코트와 시설을 보호하고 더 안전하게 플레이해요.</span></div></li>
-    <li class="reveal"><svg class="ico"><use href="#i-exit"/></svg><div><b>비상구는 비상시에만</b><span>위급한 상황을 위해 항상 비워 주세요.</span></div></li>
-    <li class="reveal"><svg class="ico"><use href="#i-nofood"/></svg><div><b>음식과 음료는 코트 밖에서</b><span>코트는 플레이에만 집중할 수 있게 깨끗하게.</span></div></li>
-    <li class="reveal"><svg class="ico"><use href="#i-nodelivery"/></svg><div><b>배달 음식은 삼가 주세요</b><span>라운지에서는 가벼운 음료와 휴식을.</span></div></li>
-    <li class="reveal"><svg class="ico"><use href="#i-tidy"/></svg><div><b>사용한 자리는 깨끗하게</b><span>다음 이용자를 위해 정리해 주세요.</span></div></li>
+    <li class="reveal"><svg class="ico"><use href="#i-shoe"/></svg><div><b>실내 운동화는 꼭 착용</b></div></li>
+    <li class="reveal"><svg class="ico"><use href="#i-exit"/></svg><div><b>비상구는 비상시에만</b></div></li>
+    <li class="reveal"><svg class="ico"><use href="#i-nofood"/></svg><div><b>음식과 음료는 코트 밖에서</b></div></li>
+    <li class="reveal"><svg class="ico"><use href="#i-nodelivery"/></svg><div><b>배달 음식은 삼가 주세요</b></div></li>
+    <li class="reveal"><svg class="ico"><use href="#i-tidy"/></svg><div><b>사용한 자리는 깨끗하게</b></div></li>
   </ol>
 </section>
 
 <!-- ───────── VISIT ───────── -->
 <section class="visit sec" id="visit" aria-labelledby="visit-h">
   <header class="sec-head reveal">
-    <p class="tag-en">FIND US</p>
     <h2 id="visit-h">광명G타워 A동,<br>지하 2층</h2>
     <p class="addr" id="addr">경기 광명시 소하로 190 광명G타워 지하2층 A동</p>
   </header>
@@ -235,13 +229,13 @@
 
     <div class="contact reveal">
       <a class="act act-naver" data-naver href="https://map.naver.com/p/search/316%ED%94%BC%ED%81%B4%EB%B3%BC" target="_blank" rel="noopener">
-        <svg class="ico"><use href="#i-pin"/></svg><span><b>네이버 지도에서 보기</b><small>길찾기 · 장소 정보</small></span><svg class="ico end"><use href="#i-out"/></svg></a>
+        <svg class="ico"><use href="#i-pin"/></svg><span><b>네이버 지도에서 보기</b></span><svg class="ico end"><use href="#i-out"/></svg></a>
       <a class="act" href="tel:050714088543">
-        <svg class="ico"><use href="#i-phone"/></svg><span><b>0507-1408-8543</b><small>눌러서 전화하기</small></span><svg class="ico end"><use href="#i-go"/></svg></a>
-      <button class="act act-kakao" type="button" data-copy="316피클볼" data-done="‘316피클볼’ 복사 완료. 카카오톡에서 검색하세요">
-        <svg class="ico"><use href="#i-talk"/></svg><span><b>카카오톡 ‘316피클볼’</b><small>눌러서 검색어 복사</small></span><svg class="ico end"><use href="#i-copy"/></svg></button>
+        <svg class="ico"><use href="#i-phone"/></svg><span><b>0507-1408-8543</b></span><svg class="ico end"><use href="#i-go"/></svg></a>
+      <a class="act act-kakao" data-kakao href="https://open.kakao.com/o/gjo9nTNi" target="_blank" rel="noopener">
+        <svg class="ico"><use href="#i-talk"/></svg><span><b>카카오톡 문의</b></span><svg class="ico end"><use href="#i-out"/></svg></a>
       <button class="act" type="button" data-copy="경기 광명시 소하로 190 광명G타워 지하2층 A동" data-done="주소를 복사했어요">
-        <svg class="ico"><use href="#i-stairs"/></svg><span><b>주소 복사</b><small>내비게이션에 붙여넣기</small></span><svg class="ico end"><use href="#i-copy"/></svg></button>
+        <svg class="ico"><use href="#i-stairs"/></svg><span><b>주소 복사</b></span><svg class="ico end"><use href="#i-copy"/></svg></button>
     </div>
   </div>
 </section>
@@ -255,16 +249,16 @@
 
 <nav class="dock" id="dock" aria-label="바로 연락하기">
   <a href="tel:050714088543"><svg class="ico"><use href="#i-phone"/></svg>전화</a>
-  <button type="button" data-copy="316피클볼" data-done="‘316피클볼’ 복사 완료. 카카오톡에서 검색하세요"><svg class="ico"><use href="#i-talk"/></svg>카카오톡</button>
+  <a data-kakao href="https://open.kakao.com/o/gjo9nTNi" target="_blank" rel="noopener"><svg class="ico"><use href="#i-talk"/></svg>카카오톡</a>
   <a class="dock-naver" data-naver href="https://map.naver.com/p/search/316%ED%94%BC%ED%81%B4%EB%B3%BC" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>네이버 지도</a>
 </nav>
 
 <dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
   <div class="sheet-in">
-    <div class="sheet-head"><h2 id="sheet-h">어떻게 문의하시겠어요?</h2><button type="button" class="x" data-close aria-label="닫기"><svg class="ico"><use href="#i-close"/></svg></button></div>
+    <div class="sheet-head"><h2 id="sheet-h">문의하기</h2><button type="button" class="x" data-close aria-label="닫기"><svg class="ico"><use href="#i-close"/></svg></button></div>
     <a class="act" href="tel:050714088543"><svg class="ico"><use href="#i-phone"/></svg><span><b>전화하기</b><small>0507-1408-8543</small></span><svg class="ico end"><use href="#i-go"/></svg></a>
-    <button class="act act-kakao" type="button" data-copy="316피클볼" data-done="‘316피클볼’ 복사 완료. 카카오톡에서 검색하세요"><svg class="ico"><use href="#i-talk"/></svg><span><b>카카오톡 문의</b><small>‘316피클볼’ 복사 후 검색</small></span><svg class="ico end"><use href="#i-copy"/></svg></button>
-    <a class="act act-naver" data-naver href="https://map.naver.com/p/search/316%ED%94%BC%ED%81%B4%EB%B3%BC" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg><span><b>네이버에서 보기</b><small>지도 · 장소 정보</small></span><svg class="ico end"><use href="#i-out"/></svg></a>
+    <a class="act act-kakao" data-kakao href="https://open.kakao.com/o/gjo9nTNi" target="_blank" rel="noopener"><svg class="ico"><use href="#i-talk"/></svg><span><b>카카오톡 문의</b></span><svg class="ico end"><use href="#i-out"/></svg></a>
+    <a class="act act-naver" data-naver href="https://map.naver.com/p/search/316%ED%94%BC%ED%81%B4%EB%B3%BC" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg><span><b>네이버에서 보기</b></span><svg class="ico end"><use href="#i-out"/></svg></a>
   </div>
 </dialog>
 
